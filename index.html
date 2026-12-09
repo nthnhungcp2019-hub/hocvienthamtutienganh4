@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiếng Anh 4 Global Success - Học Viện Thám Tử Từ Vựng (Unit 1 - 10)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Nunito -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Nunito', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Nền họa tiết bản đồ thám hiểm hiện đại cho học sinh lớp 4 */
+        body {
+            background-color: #f8fafc;
+            background-image: radial-gradient(#cbd5e1 1.4px, transparent 1.4px), radial-gradient(#bae6fd 1.4px, #f8fafc 1.4px);
+            background-size: 36px 36px;
+            background-position: 0 0, 18px 18px;
+        }
+
+        /* Nút bấm nổi 3D xúc giác */
+        .btn-3d {
+            transition: all 0.12s ease;
+            box-shadow: 0 5px 0 rgba(15, 23, 42, 0.22);
+        }
+        .btn-3d:active:not(:disabled) {
+            transform: translateY(4px);
+            box-shadow: 0 1px 0 rgba(15, 23, 42, 0.22);
+        }
+
+        .btn-3d-blue { box-shadow: 0 5px 0 #1d4ed8; }
+        .btn-3d-blue:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 1px 0 #1d4ed8; }
+
+        .btn-3d-amber { box-shadow: 0 5px 0 #b45309; }
+        .btn-3d-amber:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 1px 0 #b45309; }
+
+        .btn-3d-emerald { box-shadow: 0 5px 0 #047857; }
+        .btn-3d-emerald:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 1px 0 #047857; }
+
+        .btn-3d-purple { box-shadow: 0 5px 0 #6d28d9; }
+        .btn-3d-purple:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 1px 0 #6d28d9; }
+
+        /* Hiệu ứng rung, nảy & sóng âm */
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25%, 75% { transform: translateX(-7px); }
+            50% { transform: translateX(7px); }
+        }
+        .animate-shake { animation: shake 0.35s ease-in-out; }
+
+        @keyframes pop-in {
+            0% { transform: scale(0.88); }
+            65% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .animate-pop { animation: pop-in 0.28s ease-out; }
+
+        @keyframes pulse-audio {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        .audio-playing {
+            animation: pulse-audio 0.8s infinite;
+            background-color: #f59e0b !important;
+            color: #ffffff !important;
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased min-h-screen flex flex-col select-none">
+
+    <!-- Header Học Viện Thám Tử Tiếng Anh 4 -->
+    <header class="bg-gradient-to-r from-slate-900 via-blue-900 to-indigo-900 text-white shadow-lg sticky top-0 z-40 border-b-4 border-amber-400">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex flex-col md:flex-row items-center justify-between gap-3">
+            <!-- Logo & Tiêu đề -->
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-2xl bg-amber-400 text-slate-950 flex items-center justify-center text-2xl shadow-md border-2 border-white shrink-0">
+                    🕵️‍♂️
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="bg-amber-400 text-slate-950 text-[11px] font-black px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+                            Global Success 4
+                        </span>
+                        <span class="text-xs font-bold text-sky-200">Học kỳ 1: Unit 1 – Unit 10 (60 Từ Vựng)</span>
+                    </div>
+                    <h1 class="text-lg sm:text-xl font-black tracking-tight">
+                        Học Viện Thám Tử Từ Vựng Tiếng Anh Lớp 4
+                    </h1>
+                </div>
+            </div>
+
+            <!-- Thanh công cụ Tốc độ đọc, Huy hiệu & Quay về Sảnh -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-2xl border border-white/20">
+                <div class="flex items-center gap-1" title="Điều chỉnh tốc độ đọc">
+                    <span class="text-xs font-extrabold text-amber-300 mr-1"><i class="fa-solid fa-volume-high mr-1"></i>Tốc độ:</span>
+                    <button onclick="setGlobalRate(0.65)" data-rate="0.65" class="rate-btn px-2 py-1 rounded-lg text-xs font-extrabold bg-white/15 hover:bg-white/25 transition">0.65x</button>
+                    <button onclick="setGlobalRate(0.85)" data-rate="0.85" class="rate-btn px-2 py-1 rounded-lg text-xs font-extrabold bg-amber-400 text-slate-950 transition">0.85x</button>
+                    <button onclick="setGlobalRate(1.0)" data-rate="1.0" class="rate-btn px-2 py-1 rounded-lg text-xs font-extrabold bg-white/15 hover:bg-white/25 transition">1.0x</button>
+                </div>
+
+                <div class="h-5 w-px bg-white/25"></div>
+
+                <div class="flex items-center gap-1.5 bg-amber-400/20 px-3 py-1 rounded-xl border border-amber-300/40">
+                    <span class="text-base">🏆</span>
+                    <span class="text-xs font-bold text-amber-100">Huy hiệu:</span>
+                    <strong id="badge-points" class="text-sm sm:text-base font-black text-amber-300">0</strong>
+                </div>
+
+                <button id="btn-back-hq" onclick="showScreen('hq')" class="hidden px-3 py-1.5 rounded-xl bg-white text-slate-900 hover:bg-amber-50 font-black text-xs shadow-sm transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-compass"></i> Trụ Sở Chính
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Nội dung chính -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-6">
+
+        <!-- ========================================================= -->
+        <!-- MÀN HÌNH 1: TRỤ SỞ THÁM TỬ (CHỌN CHẾ ĐỘ & UNIT 1 - 10)    -->
+        <!-- ========================================================= -->
+        <section id="screen-hq" class="space-y-6">
+            <!-- Bảng chọn 4 trò chơi sáng tạo mới cho lớp 4 -->
+            <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-md border-2 border-slate-200/80">
+                <div class="text-center max-w-2xl mx-auto mb-5">
+                    <h2 class="text-xl sm:text-2xl font-black text-slate-900">Bước 1: Chọn Nhiệm Vụ Thám Tử Lớp 4 🔍</h2>
+                    <p class="text-xs sm:text-sm font-semibold text-slate-500 mt-1">4 thử thách trí tuệ mới lạ giúp em làm chủ từ vựng, ngữ cảnh câu và chính tả Tiếng Anh 4 Global Success!</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                    <!-- Game 1: Mật Mã Ô Chữ (Crossword Code) -->
+                    <button onclick="selectMode('crossword')" id="mode-card-crossword" class="mode-card p-4 rounded-2xl border-4 border-blue-600 bg-blue-50 text-left transition flex flex-col justify-between gap-2 relative shadow-sm">
+                        <span class="absolute top-3 right-3 text-blue-600 text-lg check-mark"><i class="fa-solid fa-circle-check"></i></span>
+                        <div class="w-11 h-11 rounded-2xl bg-blue-600 text-white flex items-center justify-center text-xl shadow-sm">🔐</div>
+                        <div>
+                            <h3 class="font-black text-base text-slate-800">1. Giải Mật Mã Từ Vựng</h3>
+                            <p class="text-xs font-semibold text-slate-500 mt-0.5">Đọc manh mối tình huống, nghe loa và gõ đúng từ khóa mở két sắt!</p>
+                        </div>
+                    </button>
+
+                    <!-- Game 2: Bắn Bia Ngữ Cảnh (Context Sniper / Cloze) -->
+                    <button onclick="selectMode('cloze')" id="mode-card-cloze" class="mode-card p-4 rounded-2xl border-4 border-slate-200 bg-white hover:border-amber-400 text-left transition flex flex-col justify-between gap-2 relative">
+                        <span class="hidden absolute top-3 right-3 text-amber-500 text-lg check-mark"><i class="fa-solid fa-circle-check"></i></span>
+                        <div class="w-11 h-11 rounded-2xl bg-amber-500 text-white flex items-center justify-center text-xl shadow-sm">🎯</div>
+                        <div>
+                            <h3 class="font-black text-base text-slate-800">2. Điền Khuyết Ngữ Cảnh</h3>
+                            <p class="text-xs font-semibold text-slate-500 mt-0.5">Đọc câu hội thoại SGK bị khuyết từ và chọn đúng mảnh ghép còn thiếu.</p>
+                        </div>
+                    </button>
+
+                    <!-- Game 3: Thám Tử Tìm Kẻ Lạ Mặt (Odd One Out) -->
+                    <button onclick="selectMode('oddone')" id="mode-card-oddone" class="mode-card p-4 rounded-2xl border-4 border-slate-200 bg-white hover:border-emerald-400 text-left transition flex flex-col justify-between gap-2 relative">
+                        <span class="hidden absolute top-3 right-3 text-emerald-600 text-lg check-mark"><i class="fa-solid fa-circle-check"></i></span>
+                        <div class="w-11 h-11 rounded-2xl bg-emerald-500 text-white flex items-center justify-center text-xl shadow-sm">🕵️</div>
+                        <div>
+                            <h3 class="font-black text-base text-slate-800">3. Tìm Từ Khác Nhóm</h3>
+                            <p class="text-xs font-semibold text-slate-500 mt-0.5">Quan sát 4 thẻ từ vựng và tìm ra từ không thuộc cùng chủ đề Unit!</p>
+                        </div>
+                    </button>
+
+                    <!-- Game 4: Lưới Đấu Trí 3x3 (Tic-Tac-Toe Vocab) -->
+                    <button onclick="selectMode('tictactoe')" id="mode-card-tictactoe" class="mode-card p-4 rounded-2xl border-4 border-slate-200 bg-white hover:border-purple-400 text-left transition flex flex-col justify-between gap-2 relative">
+                        <span class="hidden absolute top-3 right-3 text-purple-600 text-lg check-mark"><i class="fa-solid fa-circle-check"></i></span>
+                        <div class="w-11 h-11 rounded-2xl bg-purple-600 text-white flex items-center justify-center text-xl shadow-sm">⭕</div>
+                        <div>
+                            <h3 class="font-black text-base text-slate-800">4. Cờ Ca-Rô Trí Tuệ 3x3</h3>
+                            <p class="text-xs font-semibold text-slate-500 mt-0.5">Trả lời đúng từ vựng ở từng ô để xếp thẳng 3 ngôi sao chiến thắng Robot!</p>
+                        </div>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Danh sách 10 Units Tiếng Anh 4 Global Success -->
+            <div class="space-y-3">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-1">
+                    <h2 class="text-xl sm:text-2xl font-black text-slate-900">Bước 2: Chọn Hồ Sơ Bài Học (Unit 1 – Unit 10) 📁</h2>
+                    <div class="flex flex-wrap gap-2">
+                        <button onclick="openStudyArchive('all')" class="px-3.5 py-2 rounded-2xl bg-white border-2 border-slate-200 hover:border-blue-400 text-slate-700 font-black text-xs sm:text-sm inline-flex items-center gap-1.5 shadow-2xs transition">
+                            <span>📖</span> Tra Cứu 60 Từ
+                        </button>
+                        <button onclick="startMission('all')" class="btn-3d btn-3d-blue px-4 py-2 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white font-black text-xs sm:text-sm inline-flex items-center gap-2">
+                            <span>⚡</span> Chiến Dịch Tổng Hợp (Unit 1 – 10)
+                        </button>
+                    </div>
+                </div>
+
+                <div id="units-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
+                    <!-- Render bằng JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- MÀN HÌNH PHỤ: KHO TRA CỨU TỪ VỰNG NHANH (ARCHIVE)         -->
+        <!-- ========================================================= -->
+        <section id="screen-archive" class="hidden max-w-5xl mx-auto space-y-5">
+            <div class="bg-white rounded-3xl p-4 sm:p-5 shadow-md border-2 border-slate-200 flex flex-wrap items-center justify-between gap-3">
+                <div>
+                    <span class="text-xs font-black uppercase text-blue-600">Hồ sơ dữ liệu thám tử</span>
+                    <h2 id="archive-title" class="text-lg sm:text-xl font-black text-slate-900">Từ vựng Tiếng Anh 4 Global Success</h2>
+                </div>
+                <button onclick="showScreen('hq')" class="btn-3d btn-3d-blue px-4 py-2 rounded-xl bg-blue-600 text-white font-black text-xs sm:text-sm">
+                    Quay Lại Chọn Trò Chơi
+                </button>
+            </div>
+            <div id="archive-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TRÒ CHƠI 1: GIẢI MẬT MÃ TỪ VỰNG (SAFE CRACKER / CODE)     -->
+        <!-- ========================================================= -->
+        <section id="screen-crossword" class="hidden max-w-3xl mx-auto">
+            <div class="bg-white rounded-3xl p-5 sm:p-8 shadow-xl border-4 border-blue-200 space-y-6">
+                <div class="flex items-center justify-between">
+                    <span id="cw-unit-tag" class="px-3 py-1 rounded-xl bg-blue-100 text-blue-800 font-black text-xs">Unit 1</span>
+                    <span class="text-sm font-black text-slate-600">Két số <span id="cw-step" class="text-blue-600">1</span>/<span id="cw-total">6</span></span>
+                    <span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-xl font-black text-sm">🏆 +<span id="cw-score">0</span></span>
+                </div>
+
+                <!-- Manh mối mở khóa két sắt -->
+                <div class="bg-gradient-to-br from-slate-900 to-blue-950 text-white rounded-3xl p-6 text-center space-y-3 shadow-inner">
+                    <span class="inline-block text-xs font-black uppercase tracking-widest text-amber-300 bg-white/10 px-3 py-1 rounded-full">
+                        🔐 Manh mối giải mã
+                    </span>
+                    <div class="flex items-center justify-center gap-3 pt-1">
+                        <span id="cw-emoji" class="text-5xl">🇻🇳</span>
+                        <div class="text-left">
+                            <p id="cw-vi" class="text-xl sm:text-2xl font-black text-white">Việt Nam</p>
+                            <p id="cw-clue" class="text-xs sm:text-sm text-sky-200 font-semibold mt-0.5">Câu mẫu: "I'm from _______."</p>
+                        </div>
+                    </div>
+                    <div class="pt-1 flex items-center justify-center gap-2">
+                        <button id="cw-speak-btn" onclick="speakCwTarget()" class="px-4 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-black text-xs inline-flex items-center gap-1.5 transition">
+                            <i class="fa-solid fa-volume-high"></i> Nghe mật mã
+                        </button>
+                        <button onclick="revealCwHintLetter()" class="px-3.5 py-1.5 rounded-xl bg-amber-400/20 hover:bg-amber-400/30 text-amber-300 border border-amber-300/40 font-extrabold text-xs transition">
+                            💡 Mở 1 ký tự
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Ô hiển thị mật mã đang nhập -->
+                <div id="cw-boxes" class="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 min-h-[56px]"></div>
+
+                <!-- Bàn phím chữ cái QWERTY gọn gàng dễ bấm -->
+                <div id="cw-keyboard" class="space-y-2 max-w-xl mx-auto"></div>
+
+                <div class="flex items-center justify-between pt-2 border-t border-slate-100">
+                    <button onclick="backspaceCw()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-xs sm:text-sm">
+                        <i class="fa-solid fa-delete-left mr-1"></i> Xóa ký tự
+                    </button>
+                    <button id="cw-next-btn" onclick="nextCwStep()" class="hidden btn-3d btn-3d-blue px-6 py-3 rounded-2xl bg-blue-600 text-white font-black text-sm">
+                        Két tiếp theo <i class="fa-solid fa-arrow-right ml-1"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TRÒ CHƠI 2: ĐIỀN KHUYẾT NGỮ CẢNH (CONTEXT CLOZE)          -->
+        <!-- ========================================================= -->
+        <section id="screen-cloze" class="hidden max-w-3xl mx-auto">
+            <div class="bg-white rounded-3xl p-5 sm:p-8 shadow-xl border-4 border-amber-200 space-y-6">
+                <div class="flex items-center justify-between">
+                    <span id="clz-unit-tag" class="px-3 py-1 rounded-xl bg-amber-100 text-amber-800 font-black text-xs">Unit 1</span>
+                    <span class="text-sm font-black text-slate-600">Tình huống <span id="clz-step" class="text-amber-600">1</span>/<span id="clz-total">6</span></span>
+                    <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-xl font-black text-sm">🏆 +<span id="clz-score">0</span></span>
+                </div>
+
+                <div class="bg-gradient-to-b from-amber-50 to-white rounded-3xl p-6 border-2 border-amber-100 text-center space-y-4">
+                    <div id="clz-emoji" class="w-24 h-24 mx-auto rounded-3xl bg-white border-2 border-amber-200 shadow-sm flex items-center justify-center text-5xl">
+                        🇦🇺
+                    </div>
+
+                    <div class="space-y-1.5">
+                        <p id="clz-sentence" class="text-xl sm:text-2xl font-black text-slate-900 leading-relaxed">
+                            She is from <span class="inline-block px-4 py-0.5 mx-1 rounded-xl bg-amber-200 text-amber-900 border-b-2 border-amber-500">_______</span>.
+                        </p>
+                        <p id="clz-vi" class="text-sm font-bold text-slate-500">"Bạn ấy đến từ nước Úc."</p>
+                    </div>
+
+                    <button id="clz-speak-btn" onclick="speakClozeSentence()" class="px-4 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-white font-black text-xs inline-flex items-center gap-1.5 shadow-xs transition">
+                        <i class="fa-solid fa-volume-high"></i> Nghe câu hoàn chỉnh
+                    </button>
+                </div>
+
+                <!-- 4 Mảnh ghép từ vựng -->
+                <div id="clz-options" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5"></div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TRÒ CHƠI 3: TÌM TỪ KHÁC NHÓM (ODD ONE OUT DETECTIVE)      -->
+        <!-- ========================================================= -->
+        <section id="screen-oddone" class="hidden max-w-3xl mx-auto">
+            <div class="bg-white rounded-3xl p-5 sm:p-8 shadow-xl border-4 border-emerald-200 space-y-6">
+                <div class="flex items-center justify-between">
+                    <span class="px-3 py-1 rounded-xl bg-emerald-100 text-emerald-800 font-black text-xs">Phá Án Chủ Đề</span>
+                    <span class="text-sm font-black text-slate-600">Vụ án <span id="odd-step" class="text-emerald-600">1</span>/6</span>
+                    <span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-xl font-black text-sm">🏆 +<span id="odd-score">0</span></span>
+                </div>
+
+                <div class="bg-emerald-50/70 rounded-3xl p-5 border-2 border-emerald-100 text-center space-y-1">
+                    <h3 class="text-lg sm:text-xl font-black text-emerald-950">🕵️‍♂️ Tìm 1 từ "lạc nhóm" không cùng chủ đề với 3 từ còn lại!</h3>
+                    <p id="odd-hint-topic" class="text-xs sm:text-sm font-bold text-emerald-700">Gợi ý: Có 3 từ thuộc chủ đề đang xét, 1 từ đến từ Unit khác.</p>
+                </div>
+
+                <div id="odd-cards-grid" class="grid grid-cols-2 gap-4"></div>
+
+                <div id="odd-feedback" class="hidden p-4 rounded-2xl border-2 text-center font-extrabold text-sm"></div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TRÒ CHƠI 4: CỜ CA-RÔ TRÍ TUỆ 3x3 (TIC-TAC-TOE VOCAB)      -->
+        <!-- ========================================================= -->
+        <section id="screen-tictactoe" class="hidden max-w-4xl mx-auto">
+            <div class="bg-white rounded-3xl p-5 sm:p-8 shadow-xl border-4 border-purple-200 space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-2">
+                        <span id="ttt-unit-tag" class="px-3 py-1 rounded-xl bg-purple-100 text-purple-800 font-black text-xs">Unit 1</span>
+                        <h3 class="text-base sm:text-lg font-black text-slate-800">Đấu Trí Cờ Ca-Rô 3x3 Với Robot 🤖</h3>
+                    </div>
+                    <div class="flex items-center gap-3 text-xs sm:text-sm font-black">
+                        <span class="px-3 py-1 rounded-xl bg-blue-100 text-blue-800">Bạn: ⭐</span>
+                        <span class="px-3 py-1 rounded-xl bg-rose-100 text-rose-800">Robot: 🤖</span>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                    <!-- Bàn cờ 3x3 -->
+                    <div class="lg:col-span-6">
+                        <div id="ttt-board" class="grid grid-cols-3 gap-2.5 max-w-sm mx-auto bg-purple-100 p-3 rounded-3xl border-2 border-purple-200">
+                            <!-- Render bằng JS -->
+                        </div>
+                    </div>
+
+                    <!-- Bảng giải đố để chiếm ô cờ -->
+                    <div class="lg:col-span-6 bg-slate-50 rounded-3xl p-5 border-2 border-slate-200 min-h-[260px] flex flex-col justify-center">
+                        <div id="ttt-idle-msg" class="text-center space-y-2 py-6">
+                            <div class="text-4xl">👆</div>
+                            <p class="text-base font-black text-slate-700">Chạm vào 1 ô trống trên bàn cờ 3x3</p>
+                            <p class="text-xs font-semibold text-slate-500">Trả lời đúng từ vựng để đặt ngôi sao ⭐ của em vào ô đó!</p>
+                        </div>
+
+                        <div id="ttt-question-panel" class="hidden space-y-4 animate-pop">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-black uppercase text-purple-600">Giải mã ô số <span id="ttt-cell-num">1</span></span>
+                                <button onclick="speakTttWord()" class="px-3 py-1 rounded-lg bg-purple-600 text-white text-xs font-black">
+                                    <i class="fa-solid fa-volume-high mr-1"></i> Nghe
+                                </button>
+                            </div>
+                            <div class="flex items-center gap-3 bg-white p-3 rounded-2xl border border-slate-200">
+                                <span id="ttt-q-emoji" class="text-4xl">🏫</span>
+                                <div>
+                                    <p id="ttt-q-vi" class="text-lg font-black text-slate-800">Trường học</p>
+                                    <p class="text-xs text-slate-400 font-bold">Chọn từ tiếng Anh tương ứng:</p>
+                                </div>
+                            </div>
+                            <div id="ttt-q-choices" class="grid grid-cols-2 gap-2.5"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- MÀN HÌNH HOÀN THÀNH NHIỆM VỤ                              -->
+        <!-- ========================================================= -->
+        <section id="screen-victory" class="hidden max-w-xl mx-auto">
+            <div class="bg-white rounded-3xl p-8 shadow-xl border-4 border-amber-400 text-center space-y-5 animate-pop">
+                <div class="text-6xl">🕵️‍♂️🏆🎉</div>
+                <h2 id="vic-title" class="text-2xl sm:text-3xl font-black text-slate-900">Phá Án Thành Công!</h2>
+                <p id="vic-desc" class="text-base font-bold text-slate-600">Em đã hoàn thành xuất sắc nhiệm vụ Tiếng Anh 4!</p>
+
+                <div class="bg-amber-50 border-2 border-amber-200 rounded-3xl p-5 inline-block min-w-[220px]">
+                    <span class="text-xs font-extrabold text-amber-700 uppercase block">Huy hiệu nhận được</span>
+                    <div class="text-4xl font-black text-amber-500 mt-1 flex items-center justify-center gap-2">
+                        <span>🏆</span> +<span id="vic-points">50</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+                    <button onclick="replayCurrentMission()" class="btn-3d btn-3d-blue px-6 py-3.5 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white font-black text-sm sm:text-base">
+                        <i class="fa-solid fa-rotate-right mr-1.5"></i> Chơi Vòng Mới
+                    </button>
+                    <button onclick="showScreen('hq')" class="btn-3d btn-3d-amber px-6 py-3.5 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-sm sm:text-base">
+                        <i class="fa-solid fa-compass mr-1.5"></i> Về Trụ Sở Chính
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t border-slate-200 py-4 mt-8 text-center text-xs font-bold text-slate-500">
+        Chương trình Tiếng Anh 4 – Global Success (Học kỳ 1: Unit 1 đến Unit 10) • Học Viện Thám Tử Từ Vựng
+    </footer>
+
+    <!-- ========================================================= -->
+    <!-- JAVASCRIPT: DỮ LIỆU TIẾNG ANH 4 GLOBAL SUCCESS (UNIT 1-10)-->
+    <!-- ========================================================= -->
+    <script>
+        // ============================================================
+        // 1. DỮ LIỆU 10 UNITS SGK TIẾNG ANH 4 GLOBAL SUCCESS (60 TỪ)
+        // ============================================================
+        const GRADE4_UNITS = [
+            {
+                unit: 1,
+                title: "My friends",
+                viTitle: "Những người bạn của mình (Quốc gia)",
+                emoji: "🌍",
+                bg: "#dbeafe",
+                accent: "#1d4ed8",
+                words: [
+                    { id: "g4_1_1", word: "Viet Nam", ipa: "/ˌvjet ˈnæm/", vi: "Nước Việt Nam", emoji: "🇻🇳", sentence: "I am from Viet Nam.", sentVi: "Mình đến từ Việt Nam." },
+                    { id: "g4_1_2", word: "Britain", ipa: "/ˈbrɪtn/", vi: "Nước Anh", emoji: "🇬🇧", sentence: "He is from Britain.", sentVi: "Cậu ấy đến từ nước Anh." },
+                    { id: "g4_1_3", word: "Australia", ipa: "/ɒˈstreɪliə/", vi: "Nước Úc", emoji: "🇦🇺", sentence: "She is from Australia.", sentVi: "Bạn ấy đến từ nước Úc." },
+                    { id: "g4_1_4", word: "America", ipa: "/əˈmerɪkə/", vi: "Nước Mỹ", emoji: "🇺🇸", sentence: "Ben is from America.", sentVi: "Ben đến từ nước Mỹ." },
+                    { id: "g4_1_5", word: "Japan", ipa: "/dʒəˈpæn/", vi: "Nước Nhật Bản", emoji: "🇯🇵", sentence: "Akiko is from Japan.", sentVi: "Akiko đến từ Nhật Bản." },
+                    { id: "g4_1_6", word: "Singapore", ipa: "/ˌsɪŋəˈpɔːr/", vi: "Nước Xin-ga-po", emoji: "🇸🇬", sentence: "Where are you from? I'm from Singapore.", sentVi: "Bạn từ đâu tới? Mình từ Xin-ga-po." }
+                ]
+            },
+            {
+                unit: 2,
+                title: "Time and daily routines",
+                viTitle: "Thời gian & Sinh hoạt hàng ngày",
+                emoji: "⏰",
+                bg: "#fef3c7",
+                accent: "#b45309",
+                words: [
+                    { id: "g4_2_1", word: "get up", ipa: "/ɡet ʌp/", vi: "Thức dậy", emoji: "🛏️", sentence: "I get up at six o'clock.", sentVi: "Mình thức dậy lúc 6 giờ đúng." },
+                    { id: "g4_2_2", word: "have breakfast", ipa: "/hæv ˈbrekfəst/", vi: "Ăn sáng", emoji: "🍳", sentence: "I have breakfast at six thirty.", sentVi: "Mình ăn sáng lúc 6 giờ 30." },
+                    { id: "g4_2_3", word: "go to school", ipa: "/ɡəʊ tuː skuːl/", vi: "Đi học", emoji: "🎒", sentence: "I go to school at seven o'clock.", sentVi: "Mình đi học lúc 7 giờ đúng." },
+                    { id: "g4_2_4", word: "go to bed", ipa: "/ɡəʊ tuː bed/", vi: "Đi ngủ", emoji: "😴", sentence: "I go to bed at nine fifteen.", sentVi: "Mình đi ngủ lúc 9 giờ 15." },
+                    { id: "g4_2_5", word: "fifteen", ipa: "/ˌfɪfˈtiːn/", vi: "Số mười lăm (15 phút)", emoji: "🕒", sentence: "It is seven fifteen.", sentVi: "Bây giờ là 7 giờ 15 phút." },
+                    { id: "g4_2_6", word: "thirty", ipa: "/ˈθɜːrti/", vi: "Số ba mươi (30 phút)", emoji: "🕡", sentence: "It is eight thirty.", sentVi: "Bây giờ là 8 giờ 30 phút." }
+                ]
+            },
+            {
+                unit: 3,
+                title: "My week",
+                viTitle: "Tuần lễ của mình (Các thứ trong tuần)",
+                emoji: "📅",
+                bg: "#dcfce7",
+                accent: "#15803d",
+                words: [
+                    { id: "g4_3_1", word: "Monday", ipa: "/ˈmʌndeɪ/", vi: "Thứ Hai", emoji: "1️⃣", sentence: "What day is it today? It's Monday.", sentVi: "Hôm nay là thứ mấy? Là thứ Hai." },
+                    { id: "g4_3_2", word: "Tuesday", ipa: "/ˈtjuːzdeɪ/", vi: "Thứ Ba", emoji: "2️⃣", sentence: "I study at school on Tuesday.", sentVi: "Mình học ở trường vào thứ Ba." },
+                    { id: "g4_3_3", word: "Wednesday", ipa: "/ˈwenzdeɪ/", vi: "Thứ Tư", emoji: "3️⃣", sentence: "Today is Wednesday.", sentVi: "Hôm nay là thứ Tư." },
+                    { id: "g4_3_4", word: "Thursday", ipa: "/ˈθɜːrzdeɪ/", vi: "Thứ Năm", emoji: "4️⃣", sentence: "I listen to music on Thursday.", sentVi: "Mình nghe nhạc vào thứ Năm." },
+                    { id: "g4_3_5", word: "Friday", ipa: "/ˈfraɪdeɪ/", vi: "Thứ Sáu", emoji: "5️⃣", sentence: "We play football on Friday.", sentVi: "Chúng mình đá bóng vào thứ Sáu." },
+                    { id: "g4_3_6", word: "Sunday", ipa: "/ˈsʌndeɪ/", vi: "Chủ Nhật", emoji: "☀️", sentence: "I do housework on Sunday.", sentVi: "Mình làm việc nhà vào Chủ Nhật." }
+                ]
+            },
+            {
+                unit: 4,
+                title: "My birthday party",
+                viTitle: "Tiệc sinh nhật & Các tháng",
+                emoji: "🎂",
+                bg: "#fce7f3",
+                accent: "#be185d",
+                words: [
+                    { id: "g4_4_1", word: "January", ipa: "/ˈdʒænjuəri/", vi: "Tháng Một", emoji: "🎊", sentence: "My birthday is in January.", sentVi: "Sinh nhật mình vào tháng Một." },
+                    { id: "g4_4_2", word: "March", ipa: "/mɑːrtʃ/", vi: "Tháng Ba", emoji: "🌸", sentence: "Her birthday is in March.", sentVi: "Sinh nhật bạn ấy vào tháng Ba." },
+                    { id: "g4_4_3", word: "May", ipa: "/meɪ/", vi: "Tháng Năm", emoji: "🌻", sentence: "His birthday is in May.", sentVi: "Sinh nhật cậu ấy vào tháng Năm." },
+                    { id: "g4_4_4", word: "chips", ipa: "/tʃɪps/", vi: "Khoai tây chiên", emoji: "🍟", sentence: "I want some chips.", sentVi: "Mình muốn ăn một ít khoai tây chiên." },
+                    { id: "g4_4_5", word: "grapes", ipa: "/ɡreɪps/", vi: "Những quả nho", emoji: "🍇", sentence: "I want some grapes.", sentVi: "Mình muốn ăn một ít nho." },
+                    { id: "g4_4_6", word: "lemonade", ipa: "/ˌleməˈneɪd/", vi: "Nước chanh", emoji: "🍋", sentence: "I want some lemonade.", sentVi: "Mình muốn uống một ít nước chanh." }
+                ]
+            },
+            {
+                unit: 5,
+                title: "Things we can do",
+                viTitle: "Những việc chúng mình có thể làm",
+                emoji: "🚴",
+                bg: "#e0f2fe",
+                accent: "#0369a1",
+                words: [
+                    { id: "g4_5_1", word: "ride a bike", ipa: "/raɪd ə baɪk/", vi: "Đạp xe đạp", emoji: "🚴", sentence: "I can ride a bike.", sentVi: "Mình biết đi xe đạp." },
+                    { id: "g4_5_2", word: "ride a horse", ipa: "/raɪd ə hɔːrs/", vi: "Cưỡi ngựa", emoji: "🏇", sentence: "Can you ride a horse?", sentVi: "Bạn có biết cưỡi ngựa không?" },
+                    { id: "g4_5_3", word: "play the piano", ipa: "/pleɪ ðə piˈænəʊ/", vi: "Chơi đàn piano", emoji: "🎹", sentence: "She can play the piano.", sentVi: "Bạn ấy biết chơi đàn piano." },
+                    { id: "g4_5_4", word: "play the guitar", ipa: "/pleɪ ðə ɡɪˈtɑːr/", vi: "Chơi đàn ghi-ta", emoji: "🎸", sentence: "He can play the guitar.", sentVi: "Cậu ấy biết chơi đàn ghi-ta." },
+                    { id: "g4_5_5", word: "roller skate", ipa: "/ˈrəʊlər skeɪt/", vi: "Trượt pa-tanh", emoji: "🛼", sentence: "They can roller skate.", sentVi: "Các bạn ấy biết trượt pa-tanh." },
+                    { id: "g4_5_6", word: "cook", ipa: "/kʊk/", vi: "Nấu ăn", emoji: "👩‍🍳", sentence: "Yes, I can cook.", sentVi: "Có, mình biết nấu ăn." }
+                ]
+            },
+            {
+                unit: 6,
+                title: "Our school facilities",
+                viTitle: "Cơ sở vật chất trường học",
+                emoji: "🏫",
+                bg: "#ede9fe",
+                accent: "#6d28d9",
+                words: [
+                    { id: "g4_6_1", word: "mountains", ipa: "/ˈmaʊntɪnz/", vi: "Vùng núi", emoji: "⛰️", sentence: "Our school is in the mountains.", sentVi: "Trường của chúng mình ở vùng núi." },
+                    { id: "g4_6_2", word: "village", ipa: "/ˈvɪlɪdʒ/", vi: "Ngôi làng", emoji: "🏡", sentence: "My school is in the village.", sentVi: "Trường của mình ở trong làng." },
+                    { id: "g4_6_3", word: "city", ipa: "/ˈsɪti/", vi: "Thành phố", emoji: "🏙️", sentence: "Their school is in the city.", sentVi: "Trường của các bạn ấy ở thành phố." },
+                    { id: "g4_6_4", word: "town", ipa: "/taʊn/", vi: "Thị trấn", emoji: "🏘️", sentence: "Is your school in the town?", sentVi: "Trường của bạn ở thị trấn phải không?" },
+                    { id: "g4_6_5", word: "computer room", ipa: "/kəmˈpjuːtər ruːm/", vi: "Phòng tin học / máy tính", emoji: "💻", sentence: "There is a computer room.", sentVi: "Có một phòng máy tính." },
+                    { id: "g4_6_6", word: "garden", ipa: "/ˈɡɑːrdn/", vi: "Khu vườn trường", emoji: "🌷", sentence: "There are two gardens.", sentVi: "Có hai khu vườn ở trường." }
+                ]
+            },
+            {
+                unit: 7,
+                title: "Our timetables",
+                viTitle: "Thời khóa biểu & Các môn học",
+                emoji: "📚",
+                bg: "#ffedd5",
+                accent: "#c2410c",
+                words: [
+                    { id: "g4_7_1", word: "Vietnamese", ipa: "/ˌvjetnəˈmiːz/", vi: "Môn Tiếng Việt", emoji: "📖", sentence: "I have Vietnamese today.", sentVi: "Hôm nay mình có môn Tiếng Việt." },
+                    { id: "g4_7_2", word: "English", ipa: "/ˈɪŋɡlɪʃ/", vi: "Môn Tiếng Anh", emoji: "🔤", sentence: "When do you have English?", sentVi: "Khi nào bạn có môn Tiếng Anh?" },
+                    { id: "g4_7_3", word: "Maths", ipa: "/mæθs/", vi: "Môn Toán", emoji: "➗", sentence: "We have Maths on Mondays.", sentVi: "Chúng mình có môn Toán vào thứ Hai." },
+                    { id: "g4_7_4", word: "Science", ipa: "/ˈsaɪəns/", vi: "Môn Khoa học", emoji: "🔬", sentence: "I have Science on Tuesdays.", sentVi: "Mình có môn Khoa học vào thứ Ba." },
+                    { id: "g4_7_5", word: "History", ipa: "/ˈhɪstri/", vi: "Môn Lịch sử", emoji: "🏛️", sentence: "Do you have History today?", sentVi: "Hôm nay bạn có môn Lịch sử không?" },
+                    { id: "g4_7_6", word: "Geography", ipa: "/dʒiˈɒɡrəfi/", vi: "Môn Địa lý", emoji: "🗺️", sentence: "We have Geography on Fridays.", sentVi: "Chúng mình có môn Địa lý vào thứ Sáu." }
+                ]
+            },
+            {
+                unit: 8,
+                title: "My favourite subjects",
+                viTitle: "Những môn học yêu thích",
+                emoji: "❤️",
+                bg: "#fee2e2",
+                accent: "#b91c1c",
+                words: [
+                    { id: "g4_8_1", word: "Art", ipa: "/ɑːrt/", vi: "Môn Mỹ thuật", emoji: "🎨", sentence: "My favourite subject is Art.", sentVi: "Môn học yêu thích của mình là Mỹ thuật." },
+                    { id: "g4_8_2", word: "Music", ipa: "/ˈmjuːzɪk/", vi: "Môn Âm nhạc", emoji: "🎵", sentence: "What is your favourite subject? Music.", sentVi: "Môn học yêu thích của bạn là gì? Âm nhạc." },
+                    { id: "g4_8_3", word: "PE", ipa: "/ˌpiː ˈiː/", vi: "Môn Thể dục", emoji: "🏃‍♂️", sentence: "I like PE because I like sports.", sentVi: "Mình thích Thể dục vì mình thích thể thao." },
+                    { id: "g4_8_4", word: "IT", ipa: "/ˌaɪ ˈtiː/", vi: "Môn Tin học", emoji: "🖥️", sentence: "He likes IT very much.", sentVi: "Cậu ấy rất thích môn Tin học." },
+                    { id: "g4_8_5", word: "painter", ipa: "/ˈpeɪntər/", vi: "Họa sĩ", emoji: "🖌️", sentence: "I want to be a painter.", sentVi: "Mình muốn trở thành họa sĩ." },
+                    { id: "g4_8_6", word: "singer", ipa: "/ˈsɪŋər/", vi: "Ca sĩ", emoji: "🎤", sentence: "She wants to be a singer.", sentVi: "Bạn ấy muốn trở thành ca sĩ." }
+                ]
+            },
+            {
+                unit: 9,
+                title: "Our sports day",
+                viTitle: "Ngày hội thể thao trường mình",
+                emoji: "🏅",
+                bg: "#ccfbf1",
+                accent: "#0f766e",
+                words: [
+                    { id: "g4_9_1", word: "sports day", ipa: "/spɔːrts deɪ/", vi: "Ngày hội thể thao", emoji: "🏟️", sentence: "Is your sports day in November?", sentVi: "Ngày hội thể thao của bạn vào tháng 11 phải không?" },
+                    { id: "g4_9_2", word: "August", ipa: "/ˈɔːɡəst/", vi: "Tháng Tám", emoji: "🌞", sentence: "It is in August.", sentVi: "Nó diễn ra vào tháng Tám." },
+                    { id: "g4_9_3", word: "September", ipa: "/sepˈtembər/", vi: "Tháng Chín", emoji: "🍂", sentence: "Our sports day is in September.", sentVi: "Ngày hội thể thao của chúng mình vào tháng Chín." },
+                    { id: "g4_9_4", word: "October", ipa: "/ɒkˈtəʊbər/", vi: "Tháng Mười", emoji: "🎃", sentence: "Is it in October? Yes, it is.", sentVi: "Nó vào tháng Mười phải không? Đúng vậy." },
+                    { id: "g4_9_5", word: "November", ipa: "/nəʊˈvembər/", vi: "Tháng Mười Một", emoji: "🍁", sentence: "Teachers' Day is in November.", sentVi: "Ngày Nhà giáo diễn ra vào tháng Mười Một." },
+                    { id: "g4_9_6", word: "December", ipa: "/dɪˈsembər/", vi: "Tháng Mười Hai", emoji: "❄️", sentence: "It is cold in December.", sentVi: "Trời lạnh vào tháng Mười Hai." }
+                ]
+            },
+            {
+                unit: 10,
+                title: "Our summer holidays",
+                viTitle: "Kỳ nghỉ hè của chúng mình",
+                emoji: "🏖️",
+                bg: "#fef9c3",
+                accent: "#a16207",
+                words: [
+                    { id: "g4_10_1", word: "beach", ipa: "/biːtʃ/", vi: "Bãi biển", emoji: "🏖️", sentence: "Were you at the beach last weekend?", sentVi: "Cuối tuần trước bạn ở bãi biển phải không?" },
+                    { id: "g4_10_2", word: "zoo", ipa: "/zuː/", vi: "Sở thú", emoji: "🦁", sentence: "Yes, I was at the zoo.", sentVi: "Đúng vậy, mình đã ở sở thú." },
+                    { id: "g4_10_3", word: "campsite", ipa: "/ˈkæmpsaɪt/", vi: "Khu cắm trại", emoji: "⛺", sentence: "We were at the campsite.", sentVi: "Chúng mình đã ở khu cắm trại." },
+                    { id: "g4_10_4", word: "countryside", ipa: "/ˈkʌntrisaɪd/", vi: "Vùng quê / Nông thôn", emoji: "🌾", sentence: "She was in the countryside.", sentVi: "Bạn ấy đã ở vùng quê." },
+                    { id: "g4_10_5", word: "London", ipa: "/ˈlʌndən/", vi: "Thủ đô Luân Đôn", emoji: "🎡", sentence: "Where were you last summer? In London.", sentVi: "Hè năm ngoái bạn ở đâu? Ở Luân Đôn." },
+                    { id: "g4_10_6", word: "Sydney", ipa: "/ˈsɪdni/", vi: "Thành phố Sydney", emoji: "🌉", sentence: "He was in Sydney last summer.", sentVi: "Hè năm ngoái cậu ấy ở Sydney." }
+                ]
+            }
+        ];
+
+        // ============================================================
+        // 2. QUẢN LÝ TRẠNG THÁI, ÂM THANH & PHÁT ÂM
+        // ============================================================
+        const STORAGE_KEY = "tieng_anh_4_gs_u1_10_v1";
+        let state = {
+            points: 0,
+            solvedUnits: [],
+            rate: 0.85,
+            mode: 'crossword',
+            unitParam: 1
+        };
+
+        try {
+            const saved = localStorage.getItem(STORAGE_KEY);
+            if (saved) state = { ...state, ...JSON.parse(saved) };
+        } catch (e) {}
+
+        function saveState() {
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+            document.getElementById('badge-points').textContent = state.points;
+        }
+
+        function playEffect(type) {
+            try {
+                const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                if (!AudioCtx) return;
+                const ctx = new AudioCtx();
+                const osc = ctx.createOscillator();
+                const gain = ctx.createGain();
+                osc.connect(gain);
+                gain.connect(ctx.destination);
+                const now = ctx.currentTime;
+
+                if (type === 'win') {
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(523.25, now);
+                    osc.frequency.setValueAtTime(659.25, now + 0.1);
+                    osc.frequency.setValueAtTime(783.99, now + 0.2);
+                    gain.gain.setValueAtTime(0.14, now);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.38);
+                    osc.start(now);
+                    osc.stop(now + 0.38);
+                } else if (type === 'fail') {
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(210, now);
+                    osc.frequency.setValueAtTime(160, now + 0.14);
+                    gain.gain.setValueAtTime(0.13, now);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.32);
+                    osc.start(now);
+                    osc.stop(now + 0.32);
+                }
+            } catch (e) {}
+        }
+
+        let voices = [];
+        if ('speechSynthesis' in window) {
+            voices = window.speechSynthesis.getVoices();
+            window.speechSynthesis.onvoiceschanged = () => { voices = window.speechSynthesis.getVoices(); };
+        }
+
+        function setGlobalRate(r) {
+            state.rate = Number(r);
+            saveState();
+            document.querySelectorAll('.rate-btn').forEach(btn => {
+                btn.className = Number(btn.dataset.rate) === state.rate
+                    ? "rate-btn px-2 py-1 rounded-lg text-xs font-extrabold bg-amber-400 text-slate-950 transition"
+                    : "rate-btn px-2 py-1 rounded-lg text-xs font-extrabold bg-white/15 hover:bg-white/25 transition";
+            });
+            speak("Excellent!");
+        }
+
+        function speak(text, btnEl = null) {
+            if (!('speechSynthesis' in window)) return;
+            window.speechSynthesis.cancel();
+            document.querySelectorAll('.audio-playing').forEach(el => el.classList.remove('audio-playing'));
+
+            const u = new SpeechSynthesisUtterance(text);
+            u.lang = 'en-US';
+            u.rate = state.rate || 0.85;
+            if (voices.length > 0) {
+                const chosen = voices.find(v => v.lang.startsWith('en') && (v.name.includes('Google') || v.name.includes('Natural')))
+                    || voices.find(v => v.lang.startsWith('en'));
+                if (chosen) u.voice = chosen;
+            }
+            if (btnEl) {
+                btnEl.classList.add('audio-playing');
+                u.onend = () => btnEl.classList.remove('audio-playing');
+                u.onerror = () => btnEl.classList.remove('audio-playing');
+            }
+            window.speechSynthesis.speak(u);
+        }
+
+        function shuffle(arr) {
+            const c = [...arr];
+            for (let i = c.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [c[i], c[j]] = [c[j], c[i]];
+            }
+            return c;
+        }
+
+        // ============================================================
+        // 3. ĐIỀU HƯỚNG MÀN HÌNH & TRỤ SỞ CHÍNH
+        // ============================================================
+        function showScreen(name) {
+            ['hq', 'archive', 'crossword', 'cloze', 'oddone', 'tictactoe', 'victory'].forEach(s => {
+                document.getElementById(`screen-${s}`).classList.add('hidden');
+            });
+            document.getElementById(`screen-${name}`).classList.remove('hidden');
+
+            const backBtn = document.getElementById('btn-back-hq');
+            if (name === 'hq') {
+                backBtn.classList.add('hidden');
+                renderUnitsGrid();
+            } else {
+                backBtn.classList.remove('hidden');
+            }
+        }
+
+        function selectMode(mode) {
+            state.mode = mode;
+            const styleMap = {
+                crossword: 'border-blue-600 bg-blue-50',
+                cloze: 'border-amber-500 bg-amber-50',
+                oddone: 'border-emerald-500 bg-emerald-50',
+                tictactoe: 'border-purple-600 bg-purple-50'
+            };
+
+            document.querySelectorAll('.mode-card').forEach(el => {
+                el.className = "mode-card p-4 rounded-2xl border-4 border-slate-200 bg-white hover:border-blue-300 text-left transition flex flex-col justify-between gap-2 relative";
+                el.querySelector('.check-mark').classList.add('hidden');
+            });
+
+            const active = document.getElementById(`mode-card-${mode}`);
+            active.className = `mode-card p-4 rounded-2xl border-4 ${styleMap[mode]} text-left transition flex flex-col justify-between gap-2 relative shadow-sm`;
+            active.querySelector('.check-mark').classList.remove('hidden');
+        }
+
+        function renderUnitsGrid() {
+            const grid = document.getElementById('units-grid');
+            grid.innerHTML = GRADE4_UNITS.map(u => {
+                const isSolved = state.solvedUnits.includes(u.unit);
+                return `
+                    <button onclick="startMission(${u.unit})" class="btn-3d bg-white rounded-3xl p-4 border-2 border-slate-200 hover:border-blue-500 text-left flex flex-col justify-between gap-2.5 relative group">
+                        ${isSolved ? `<span class="absolute top-2.5 right-2.5 bg-emerald-100 text-emerald-700 text-[10px] font-black px-2 py-0.5 rounded-full"><i class="fa-solid fa-check mr-0.5"></i>Đạt</span>` : ''}
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-12 h-12 rounded-2xl flex items-center justify-center text-2xl shrink-0 shadow-inner" style="background-color: ${u.bg}">
+                                ${u.emoji}
+                            </div>
+                            <div class="min-w-0">
+                                <span class="text-[11px] font-black uppercase tracking-wider block" style="color: ${u.accent}">Unit ${u.unit}</span>
+                                <h3 class="text-sm font-black text-slate-800 truncate group-hover:text-blue-600 transition">${u.title}</h3>
+                                <p class="text-[11px] font-bold text-slate-500 truncate">${u.viTitle}</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-1 pt-2 border-t border-slate-100">
+                            ${u.words.slice(0, 2).map(w => `<span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-slate-100 text-slate-600">${w.word}</span>`).join('')}
+                            <span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-blue-50 text-blue-700">+4 từ</span>
+                        </div>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function getPool(unitParam) {
+            if (unitParam === 'all') {
+                return GRADE4_UNITS.flatMap(u => u.words.map(w => ({ ...w, unitObj: u })));
+            }
+            const u = GRADE4_UNITS.find(x => x.unit === Number(unitParam)) || GRADE4_UNITS[0];
+            return u.words.map(w => ({ ...w, unitObj: u }));
+        }
+
+        function openStudyArchive(unitParam) {
+            showScreen('archive');
+            const pool = getPool(unitParam);
+            document.getElementById('archive-grid').innerHTML = pool.map(item => `
+                <div class="bg-white rounded-3xl p-4 shadow-sm border border-slate-200 flex flex-col justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-3xl shrink-0" style="background-color: ${item.unitObj.bg}">
+                            ${item.emoji}
+                        </div>
+                        <div>
+                            <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-full" style="background-color: ${item.unitObj.bg}; color: ${item.unitObj.accent}">Unit ${item.unitObj.unit}</span>
+                            <h4 class="text-lg font-black text-slate-800 mt-0.5">${item.word}</h4>
+                            <p class="text-xs font-mono text-blue-600">${item.ipa}</p>
+                            <p class="text-xs font-extrabold text-teal-700">${item.vi}</p>
+                        </div>
+                    </div>
+                    <div class="bg-slate-50 rounded-xl p-2.5 text-xs space-y-0.5">
+                        <p class="font-bold text-slate-800">"${item.sentence}"</p>
+                        <p class="text-slate-500">${item.sentVi}</p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-2">
+                        <button onclick="speak('${item.word.replace(/'/g, "\\'")}', this)" class="py-1.5 rounded-xl bg-blue-50 hover:bg-blue-600 text-blue-700 hover:text-white text-xs font-black transition">
+                            <i class="fa-solid fa-volume-high mr-1"></i> Nghe từ
+                        </button>
+                        <button onclick="speak('${item.sentence.replace(/'/g, "\\'")}', this)" class="py-1.5 rounded-xl bg-amber-50 hover:bg-amber-500 text-amber-800 hover:text-white text-xs font-black transition">
+                            <i class="fa-solid fa-comment-dots mr-1"></i> Nghe câu
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function startMission(unitParam) {
+            state.unitParam = unitParam;
+            if (state.mode === 'crossword') initCrosswordGame(unitParam);
+            else if (state.mode === 'cloze') initClozeGame(unitParam);
+            else if (state.mode === 'oddone') initOddOneGame(unitParam);
+            else if (state.mode === 'tictactoe') initTicTacToeGame(unitParam);
+        }
+
+        function replayCurrentMission() {
+            startMission(state.unitParam);
+        }
+
+        function finishVictory(pts, title, desc) {
+            playEffect('win');
+            state.points += pts;
+            if (state.unitParam !== 'all' && !state.solvedUnits.includes(Number(state.unitParam))) {
+                state.solvedUnits.push(Number(state.unitParam));
+            }
+            saveState();
+            document.getElementById('vic-title').textContent = title;
+            document.getElementById('vic-desc').textContent = desc;
+            document.getElementById('vic-points').textContent = pts;
+            showScreen('victory');
+        }
+
+        // ============================================================
+        // 4. TRÒ CHƠI 1: GIẢI MẬT MÃ TỪ VỰNG (SAFE CRACKER)
+        // ============================================================
+        let cwQueue = [];
+        let cwIdx = 0;
+        let cwScore = 0;
+        let cwTyped = [];
+        let cwSolved = false;
+
+        function initCrosswordGame(unitParam) {
+            showScreen('crossword');
+            cwQueue = shuffle(getPool(unitParam)).slice(0, 6);
+            cwIdx = 0;
+            cwScore = 0;
+            document.getElementById('cw-unit-tag').textContent = unitParam === 'all' ? 'Unit 1 – 10' : `Unit ${unitParam}`;
+            document.getElementById('cw-total').textContent = cwQueue.length;
+            document.getElementById('cw-score').textContent = '0';
+            renderCwKeyboard();
+            renderCwStep();
+        }
+
+        function renderCwKeyboard() {
+            const rows = [
+                ['q','w','e','r','t','y','u','i','o','p'],
+                ['a','s','d','f','g','h','j','k','l'],
+                ['z','x','c','v','b','n','m']
+            ];
+            document.getElementById('cw-keyboard').innerHTML = rows.map(row => `
+                <div class="flex justify-center gap-1 sm:gap-1.5">
+                    ${row.map(ch => `
+                        <button onclick="pressCwKey('${ch}')" class="btn-3d w-8 h-10 sm:w-10 sm:h-11 rounded-xl bg-slate-100 hover:bg-blue-100 border border-slate-300 font-black text-sm sm:text-base uppercase text-slate-800 transition">
+                            ${ch}
+                        </button>
+                    `).join('')}
+                </div>
+            `).join('');
+        }
+
+        function renderCwStep() {
+            const item = cwQueue[cwIdx];
+            cwSolved = false;
+            cwTyped = [];
+
+            document.getElementById('cw-step').textContent = cwIdx + 1;
+            document.getElementById('cw-emoji').textContent = item.emoji;
+            document.getElementById('cw-vi').textContent = item.vi;
+
+            const maskedSentence = item.sentence.replace(new RegExp(item.word, 'i'), '_______');
+            document.getElementById('cw-clue').textContent = `Câu mẫu: "${maskedSentence}"`;
+            document.getElementById('cw-next-btn').classList.add('hidden');
+
+            renderCwBoxes();
+            setTimeout(() => speak(item.word), 250);
+        }
+
+        function renderCwBoxes() {
+            const item = cwQueue[cwIdx];
+            const cleanTarget = item.word.replace(/\s+/g, '');
+            let typedPointer = 0;
+
+            document.getElementById('cw-boxes').innerHTML = item.word.split('').map(ch => {
+                if (ch === ' ') {
+                    return `<span class="w-4"></span>`;
+                }
+                const userChar = cwTyped[typedPointer];
+                typedPointer++;
+                if (userChar) {
+                    return `<span class="w-10 h-12 sm:w-11 sm:h-13 rounded-xl ${cwSolved ? 'bg-emerald-500 border-emerald-700 text-white' : 'bg-blue-600 border-blue-800 text-white'} border-b-4 font-black text-xl sm:text-2xl flex items-center justify-center shadow-sm animate-pop">${userChar}</span>`;
+                }
+                return `<span class="w-10 h-12 sm:w-11 sm:h-13 rounded-xl bg-slate-100 border-2 border-dashed border-slate-300 flex items-center justify-center text-slate-300 font-black text-lg">•</span>`;
+            }).join('');
+        }
+
+        function pressCwKey(ch) {
+            if (cwSolved) return;
+            const item = cwQueue[cwIdx];
+            const cleanTarget = item.word.replace(/\s+/g, '');
+            if (cwTyped.length >= cleanTarget.length) return;
+
+            cwTyped.push(ch);
+            renderCwBoxes();
+
+            if (cwTyped.length === cleanTarget.length) {
+                if (cwTyped.join('').toLowerCase() === cleanTarget.toLowerCase()) {
+                    cwSolved = true;
+                    playEffect('win');
+                    speak(item.word);
+                    cwScore += 15;
+                    document.getElementById('cw-score').textContent = cwScore;
+                    renderCwBoxes();
+                    document.getElementById('cw-next-btn').classList.remove('hidden');
+                } else {
+                    playEffect('fail');
+                    const boxEl = document.getElementById('cw-boxes');
+                    boxEl.classList.add('animate-shake');
+                    setTimeout(() => boxEl.classList.remove('animate-shake'), 380);
+                }
+            }
+        }
+
+        function backspaceCw() {
+            if (cwSolved || cwTyped.length === 0) return;
+            cwTyped.pop();
+            renderCwBoxes();
+        }
+
+        function revealCwHintLetter() {
+            if (cwSolved) return;
+            const cleanTarget = cwQueue[cwIdx].word.replace(/\s+/g, '').toLowerCase();
+            let idx = cwTyped.findIndex((c, i) => c.toLowerCase() !== cleanTarget[i]);
+            if (idx === -1) idx = cwTyped.length;
+            cwTyped = cwTyped.slice(0, idx);
+            if (idx < cleanTarget.length) {
+                pressCwKey(cleanTarget[idx]);
+            }
+        }
+
+        function speakCwTarget() {
+            speak(cwQueue[cwIdx].word, document.getElementById('cw-speak-btn'));
+        }
+
+        function nextCwStep() {
+            cwIdx++;
+            if (cwIdx >= cwQueue.length) {
+                finishVictory(cwScore, "Mở Khóa Toàn Bộ Két Sắt!", `Thám tử đã giải mã thành công ${cwQueue.length} từ khóa Tiếng Anh 4!`);
+                return;
+            }
+            renderCwStep();
+        }
+
+        // ============================================================
+        // 5. TRÒ CHƠI 2: ĐIỀN KHUYẾT NGỮ CẢNH (CONTEXT CLOZE)
+        // ============================================================
+        let clzQueue = [];
+        let clzIdx = 0;
+        let clzScore = 0;
+        let clzLock = false;
+
+        function initClozeGame(unitParam) {
+            showScreen('cloze');
+            const pool = shuffle(getPool(unitParam)).slice(0, 6);
+            const allWords = getPool('all');
+
+            clzQueue = pool.map(item => {
+                const distractors = shuffle(allWords.filter(w => w.id !== item.id)).slice(0, 3);
+                return {
+                    item,
+                    options: shuffle([item, ...distractors])
+                };
+            });
+
+            clzIdx = 0;
+            clzScore = 0;
+            document.getElementById('clz-unit-tag').textContent = unitParam === 'all' ? 'Unit 1 – 10' : `Unit ${unitParam}`;
+            document.getElementById('clz-total').textContent = clzQueue.length;
+            document.getElementById('clz-score').textContent = '0';
+            renderClozeStep();
+        }
+
+        function renderClozeStep() {
+            clzLock = false;
+            const q = clzQueue[clzIdx];
+            document.getElementById('clz-step').textContent = clzIdx + 1;
+            document.getElementById('clz-emoji').textContent = q.item.emoji;
+            document.getElementById('clz-vi').textContent = `"${q.item.sentVi}"`;
+
+            const blankHtml = `<span id="clz-blank-slot" class="inline-block px-4 py-0.5 mx-1 rounded-xl bg-amber-200 text-amber-900 border-b-2 border-amber-500">_______</span>`;
+            document.getElementById('clz-sentence').innerHTML = q.item.sentence.replace(new RegExp(q.item.word, 'i'), blankHtml);
+
+            document.getElementById('clz-options').innerHTML = q.options.map(opt => `
+                <button onclick="pickClozeOption('${opt.id}', this)" class="btn-3d p-4 rounded-2xl border-2 border-slate-200 hover:border-amber-500 bg-white font-black text-base sm:text-lg text-slate-800 transition">
+                    ${opt.word}
+                </button>
+            `).join('');
+        }
+
+        function speakClozeSentence() {
+            speak(clzQueue[clzIdx].item.sentence, document.getElementById('clz-speak-btn'));
+        }
+
+        function pickClozeOption(chosenId, btnEl) {
+            if (clzLock) return;
+            const q = clzQueue[clzIdx];
+
+            if (chosenId === q.item.id) {
+                clzLock = true;
+                playEffect('win');
+                speak(q.item.sentence);
+                btnEl.className = "btn-3d p-4 rounded-2xl border-2 border-emerald-600 bg-emerald-500 text-white font-black text-base sm:text-lg animate-pop";
+                const slot = document.getElementById('clz-blank-slot');
+                if (slot) {
+                    slot.textContent = q.item.word;
+                    slot.className = "inline-block px-3 py-0.5 mx-1 rounded-xl bg-emerald-500 text-white";
+                }
+                clzScore += 10;
+                document.getElementById('clz-score').textContent = clzScore;
+
+                setTimeout(() => {
+                    clzIdx++;
+                    if (clzIdx >= clzQueue.length) {
+                        finishVictory(clzScore, "Bậc Thầy Ngữ Cảnh!", "Em đã hoàn thành chính xác các câu giao tiếp Tiếng Anh 4!");
+                    } else {
+                        renderClozeStep();
+                    }
+                }, 1100);
+            } else {
+                playEffect('fail');
+                btnEl.classList.add('animate-shake', 'border-rose-500', 'bg-rose-50');
+                setTimeout(() => btnEl.classList.remove('animate-shake', 'border-rose-500', 'bg-rose-50'), 400);
+            }
+        }
+
+        // ============================================================
+        // 6. TRÒ CHƠI 3: TÌM TỪ KHÁC NHÓM (ODD ONE OUT DETECTIVE)
+        // ============================================================
+        let oddCases = [];
+        let oddIdx = 0;
+        let oddScore = 0;
+        let oddLock = false;
+
+        function initOddOneGame(unitParam) {
+            showScreen('oddone');
+            oddCases = [];
+
+            for (let i = 0; i < 6; i++) {
+                const mainUnit = unitParam === 'all'
+                    ? shuffle(GRADE4_UNITS)[0]
+                    : (GRADE4_UNITS.find(u => u.unit === Number(unitParam)) || GRADE4_UNITS[0]);
+
+                const otherUnits = GRADE4_UNITS.filter(u => u.unit !== mainUnit.unit);
+                const intruderUnit = shuffle(otherUnits)[0];
+
+                const threeValid = shuffle(mainUnit.words).slice(0, 3).map(w => ({ ...w, isIntruder: false, unitTitle: mainUnit.title, unitNum: mainUnit.unit }));
+                const oneIntruder = { ...shuffle(intruderUnit.words)[0], isIntruder: true, unitTitle: intruderUnit.title, unitNum: intruderUnit.unit };
+
+                oddCases.push({
+                    mainUnit,
+                    cards: shuffle([...threeValid, oneIntruder])
+                });
+            }
+
+            oddIdx = 0;
+            oddScore = 0;
+            document.getElementById('odd-score').textContent = '0';
+            renderOddStep();
+        }
+
+        function renderOddStep() {
+            oddLock = false;
+            const c = oddCases[oddIdx];
+            document.getElementById('odd-step').textContent = oddIdx + 1;
+            document.getElementById('odd-hint-topic').textContent = `Manh mối: Có 3 từ thuộc chủ đề "${c.mainUnit.viTitle}", 1 từ đến từ chủ đề khác!`;
+            document.getElementById('odd-feedback').classList.add('hidden');
+
+            document.getElementById('odd-cards-grid').innerHTML = c.cards.map((card, idx) => `
+                <button onclick="pickOddCard(${idx}, this)" class="btn-3d p-5 rounded-3xl border-4 border-slate-200 hover:border-emerald-500 bg-white flex flex-col items-center justify-center gap-2 transition">
+                    <span class="text-5xl">${card.emoji}</span>
+                    <span class="text-lg sm:text-xl font-black text-slate-800">${card.word}</span>
+                    <span class="text-xs font-bold text-slate-400">${card.vi}</span>
+                </button>
+            `).join('');
+        }
+
+        function pickOddCard(idx, btnEl) {
+            if (oddLock) return;
+            const c = oddCases[oddIdx];
+            const picked = c.cards[idx];
+            speak(picked.word);
+
+            if (picked.isIntruder) {
+                oddLock = true;
+                playEffect('win');
+                btnEl.className = "btn-3d p-5 rounded-3xl border-4 border-emerald-500 bg-emerald-50 flex flex-col items-center justify-center gap-2 animate-pop";
+                oddScore += 10;
+                document.getElementById('odd-score').textContent = oddScore;
+
+                const fb = document.getElementById('odd-feedback');
+                fb.className = "p-4 rounded-2xl border-2 bg-emerald-50 border-emerald-300 text-emerald-900 text-center font-extrabold text-sm animate-pop";
+                fb.innerHTML = `🎯 Chính xác! <strong>"${picked.word}"</strong> thuộc <strong>Unit ${picked.unitNum} (${picked.unitTitle})</strong>, khác với 3 từ còn lại!`;
+                fb.classList.remove('hidden');
+
+                setTimeout(() => {
+                    oddIdx++;
+                    if (oddIdx >= oddCases.length) {
+                        finishVictory(oddScore, "Thám Tử Siêu Hạng!", "Em đã phân biệt xuất sắc các nhóm chủ đề từ vựng Tiếng Anh 4!");
+                    } else {
+                        renderOddStep();
+                    }
+                }, 1300);
+            } else {
+                playEffect('fail');
+                btnEl.classList.add('animate-shake', 'border-rose-400', 'bg-rose-50');
+                setTimeout(() => btnEl.classList.remove('animate-shake', 'border-rose-400', 'bg-rose-50'), 420);
+            }
+        }
+
+        // ============================================================
+        // 7. TRÒ CHƠI 4: CỜ CA-RÔ TRÍ TUỆ 3x3 (TIC-TAC-TOE VOCAB)
+        // ============================================================
+        let tttBoard = []; // null | 'player' | 'bot'
+        let tttCellsData = [];
+        let activeCellIdx = null;
+        let tttGameOver = false;
+
+        function initTicTacToeGame(unitParam) {
+            showScreen('tictactoe');
+            tttBoard = Array(9).fill(null);
+            activeCellIdx = null;
+            tttGameOver = false;
+
+            document.getElementById('ttt-unit-tag').textContent = unitParam === 'all' ? 'Unit 1 – 10' : `Unit ${unitParam}`;
+            document.getElementById('ttt-idle-msg').classList.remove('hidden');
+            document.getElementById('ttt-question-panel').classList.add('hidden');
+
+            const unitWords = getPool(unitParam);
+            const allWords = getPool('all');
+            const expanded = unitParam === 'all' ? shuffle(unitWords).slice(0, 9) : shuffle([...unitWords, ...unitWords]).slice(0, 9);
+
+            tttCellsData = expanded.map(target => {
+                const distractors = shuffle(allWords.filter(w => w.id !== target.id)).slice(0, 3);
+                return {
+                    target,
+                    choices: shuffle([target, ...distractors])
+                };
+            });
+
+            renderTttBoard();
+        }
+
+        function renderTttBoard() {
+            const boardEl = document.getElementById('ttt-board');
+            boardEl.innerHTML = tttBoard.map((owner, idx) => {
+                if (owner === 'player') {
+                    return `<div class="h-24 sm:h-28 rounded-2xl bg-blue-500 text-white flex flex-col items-center justify-center shadow-inner animate-pop"><span class="text-4xl">⭐</span><span class="text-[10px] font-black uppercase mt-1">Bạn</span></div>`;
+                }
+                if (owner === 'bot') {
+                    return `<div class="h-24 sm:h-28 rounded-2xl bg-rose-500 text-white flex flex-col items-center justify-center shadow-inner animate-pop"><span class="text-4xl">🤖</span><span class="text-[10px] font-black uppercase mt-1">Robot</span></div>`;
+                }
+                const isSelected = activeCellIdx === idx;
+                const cellItem = tttCellsData[idx].target;
+                return `
+                    <button onclick="selectTttCell(${idx})" class="btn-3d h-24 sm:h-28 rounded-2xl ${isSelected ? 'bg-amber-200 border-4 border-amber-500' : 'bg-white hover:bg-purple-50 border-2 border-purple-200'} flex flex-col items-center justify-center p-2 transition">
+                        <span class="text-3xl">${cellItem.emoji}</span>
+                        <span class="text-[11px] font-black text-slate-500 mt-1">Ô #${idx + 1}</span>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function selectTttCell(idx) {
+            if (tttGameOver || tttBoard[idx] !== null) return;
+            activeCellIdx = idx;
+            renderTttBoard();
+
+            const cellData = tttCellsData[idx];
+            document.getElementById('ttt-idle-msg').classList.add('hidden');
+            document.getElementById('ttt-question-panel').classList.remove('hidden');
+            document.getElementById('ttt-cell-num').textContent = idx + 1;
+            document.getElementById('ttt-q-emoji').textContent = cellData.target.emoji;
+            document.getElementById('ttt-q-vi').textContent = cellData.target.vi;
+
+            document.getElementById('ttt-q-choices').innerHTML = cellData.choices.map(opt => `
+                <button onclick="answerTttCell('${opt.id}', this)" class="py-2.5 px-3 rounded-xl border-2 border-slate-200 hover:border-purple-500 bg-white font-black text-xs sm:text-sm text-slate-800 transition">
+                    ${opt.word}
+                </button>
+            `).join('');
+
+            speak(cellData.target.word);
+        }
+
+        function speakTttWord() {
+            if (activeCellIdx !== null) speak(tttCellsData[activeCellIdx].target.word);
+        }
+
+        function checkTttWinner(mark) {
+            const lines = [
+                [0,1,2],[3,4,5],[6,7,8],
+                [0,3,6],[1,4,7],[2,5,8],
+                [0,4,8],[2,4,6]
+            ];
+            return lines.some(line => line.every(i => tttBoard[i] === mark));
+        }
+
+        function answerTttCell(chosenId, btnEl) {
+            if (activeCellIdx === null || tttGameOver) return;
+            const cellData = tttCellsData[activeCellIdx];
+
+            if (chosenId === cellData.target.id) {
+                playEffect('win');
+                speak(cellData.target.word);
+                tttBoard[activeCellIdx] = 'player';
+                activeCellIdx = null;
+                document.getElementById('ttt-question-panel').classList.add('hidden');
+                document.getElementById('ttt-idle-msg').classList.remove('hidden');
+                renderTttBoard();
+
+                if (checkTttWinner('player')) {
+                    tttGameOver = true;
+                    setTimeout(() => finishVictory(40, "Chiến Thắng Robot Ca-Rô!", "Em đã xếp thẳng hàng 3 ngôi sao từ vựng tuyệt đẹp!"), 500);
+                    return;
+                }
+
+                // Lượt của Robot
+                const emptyIndices = tttBoard.map((v, i) => v === null ? i : null).filter(v => v !== null);
+                if (emptyIndices.length === 0) {
+                    tttGameOver = true;
+                    setTimeout(() => finishVictory(20, "Trận Hòa Kịch Tính!", "Em đã thi đấu ngang tài ngang sức với Robot!"), 500);
+                    return;
+                }
+
+                setTimeout(() => {
+                    const botPick = emptyIndices[Math.floor(Math.random() * emptyIndices.length)];
+                    tttBoard[botPick] = 'bot';
+                    renderTttBoard();
+
+                    if (checkTttWinner('bot')) {
+                        tttGameOver = true;
+                        setTimeout(() => finishVictory(15, "Robot Đã Thắng Vòng Này!", "Em nhận được 15 huy hiệu nỗ lực. Hãy phục thù nhé!"), 500);
+                    }
+                }, 450);
+
+            } else {
+                playEffect('fail');
+                btnEl.classList.add('animate-shake', 'border-rose-500', 'bg-rose-50');
+                setTimeout(() => btnEl.classList.remove('animate-shake', 'border-rose-500', 'bg-rose-50'), 400);
+            }
+        }
+
+        // Khởi chạy ứng dụng
+        window.addEventListener('DOMContentLoaded', () => {
+            saveState();
+            setGlobalRate(state.rate);
+            selectMode('crossword');
+            renderUnitsGrid();
+        });
+    </script>
+</body>
+</html>
